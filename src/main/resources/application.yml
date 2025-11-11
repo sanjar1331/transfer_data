@@ -1,0 +1,43 @@
+server:
+  port: 8080
+
+logging:
+  file:
+    name: logs/transfer-app.log
+
+  level:
+    root: INFO
+    org.springframework: INFO
+    org.hibernate: INFO
+    com.example.transfer: DEBUG
+
+spring:
+  datasource:
+    url: jdbc:oracle:thin:@//${DB2_HOST:localhost}:1521/${DB2_SERVICE:XE}
+    username: ${DB2_USER:C##mp_iabsdb}
+    password: ${DB2_PASSWORD:mp1331}
+    driver-class-name: oracle.jdbc.driver.OracleDriver
+
+  jpa:
+    database-platform: org.hibernate.dialect.OracleDialect
+    hibernate:
+      ddl-auto: update
+
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+app:
+  encryption:
+    key: ${APP_ENCRYPTION_KEY}
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+  info:
+    title: Transfer API
+    description: DB1 dan DB2 ga ma'lumotlarni loglash va shifrlash uchun API
+    version: "1.0.0"

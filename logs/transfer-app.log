@@ -1,0 +1,64 @@
+2025-11-10T16:17:27.030+05:00  INFO 6068 --- [main] o.example.transfer.TransferApplication   : Starting TransferApplication using Java 17.0.12 with PID 6068 (C:\Users\sanja\IdeaProjects\transfer\target\classes started by sanja in C:\Users\sanja\IdeaProjects\transfer)
+2025-11-10T16:17:27.035+05:00  INFO 6068 --- [main] o.example.transfer.TransferApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-11-10T16:17:27.575+05:00  INFO 6068 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-10T16:17:27.606+05:00  INFO 6068 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 28 ms. Found 1 JPA repository interface.
+2025-11-10T16:17:27.975+05:00  INFO 6068 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-11-10T16:17:27.975+05:00  INFO 6068 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-10T16:17:27.975+05:00  INFO 6068 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-11-10T16:17:28.017+05:00  INFO 6068 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-10T16:17:28.017+05:00  INFO 6068 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 945 ms
+2025-11-10T16:17:28.140+05:00  INFO 6068 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-10T16:17:28.193+05:00  INFO 6068 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-11-10T16:17:28.226+05:00  INFO 6068 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-10T16:17:28.380+05:00  INFO 6068 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-10T16:17:28.396+05:00  INFO 6068 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-10T16:17:28.396+05:00  WARN 6068 --- [main] c.zaxxer.hikari.util.DriverDataSource    : Registered driver with driverClassName=oracle.jdbc.driver.OracleDriver was not found, trying direct instantiation.
+2025-11-10T16:17:28.630+05:00  INFO 6068 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@1073c664
+2025-11-10T16:17:28.631+05:00  INFO 6068 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-10T16:17:28.717+05:00  WARN 6068 --- [main] org.hibernate.orm.deprecation            : HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-10T16:17:29.289+05:00  INFO 6068 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-10T16:17:30.261+05:00  INFO 6068 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-10T16:17:30.484+05:00  WARN 6068 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-10T16:17:30.739+05:00  INFO 6068 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2025-11-10T16:17:30.744+05:00  INFO 6068 --- [main] o.example.transfer.TransferApplication   : Started TransferApplication in 4.085 seconds (process running for 4.603)
+2025-11-10T16:32:11.005+05:00  INFO 6068 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-10T16:32:11.006+05:00  INFO 6068 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-11-10T16:32:11.017+05:00  INFO 6068 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-11-10T16:32:14.460+05:00  INFO 22448 --- [main] o.example.transfer.TransferApplication   : Starting TransferApplication using Java 17.0.12 with PID 22448 (C:\Users\sanja\IdeaProjects\transfer\target\classes started by sanja in C:\Users\sanja\IdeaProjects\transfer)
+2025-11-10T16:32:14.462+05:00  INFO 22448 --- [main] o.example.transfer.TransferApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-11-10T16:32:14.907+05:00  INFO 22448 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-10T16:32:14.937+05:00  INFO 22448 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 25 ms. Found 1 JPA repository interface.
+2025-11-10T16:32:15.230+05:00  INFO 22448 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-11-10T16:32:15.235+05:00  INFO 22448 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-10T16:32:15.235+05:00  INFO 22448 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-11-10T16:32:15.266+05:00  INFO 22448 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-10T16:32:15.266+05:00  INFO 22448 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 777 ms
+2025-11-10T16:32:15.363+05:00  INFO 22448 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-10T16:32:15.399+05:00  INFO 22448 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-11-10T16:32:15.418+05:00  INFO 22448 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-10T16:32:15.534+05:00  INFO 22448 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-10T16:32:15.548+05:00  INFO 22448 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-10T16:32:15.550+05:00  WARN 22448 --- [main] c.zaxxer.hikari.util.DriverDataSource    : Registered driver with driverClassName=oracle.jdbc.driver.OracleDriver was not found, trying direct instantiation.
+2025-11-10T16:32:15.751+05:00  INFO 22448 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@6c2883b1
+2025-11-10T16:32:15.753+05:00  INFO 22448 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-10T16:32:15.832+05:00  WARN 22448 --- [main] org.hibernate.orm.deprecation            : HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-10T16:32:16.305+05:00  INFO 22448 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-10T16:32:16.386+05:00  INFO 22448 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-10T16:32:16.585+05:00  WARN 22448 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-10T16:32:16.813+05:00  INFO 22448 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2025-11-10T16:32:16.819+05:00  INFO 22448 --- [main] o.example.transfer.TransferApplication   : Started TransferApplication in 2.671 seconds (process running for 3.072)
+2025-11-10T17:55:38.858+05:00  INFO 22448 --- [http-nio-8080-exec-1] o.apache.coyote.http11.Http11Processor   : Error parsing HTTP request header
+ Note: further occurrences of HTTP request parsing errors will be logged at DEBUG level.
+
+java.lang.IllegalArgumentException: Invalid character found in method name [0x160x030x010x060xc00x010x000x060xbc0x030x030x91wD0xdeTY0x8b0xd90xac0xaf0xef0x180xeb0xd2M0xff0x090x970xb70xa3-0xd10x0260xa60x1b0x070xbb0xd0=0xbbu ]. HTTP method names must be tokens
+	at org.apache.coyote.http11.Http11InputBuffer.parseRequestLine(Http11InputBuffer.java:407) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:264) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at java.base/java.lang.Thread.run(Thread.java:842) ~[na:na]
+
